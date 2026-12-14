@@ -21,8 +21,8 @@
 
 <div align="center"><h3><img alt="dsmark" align="center" height="70px" width="70px" src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif">Languages-Frameworks-Tools<b><img alt="dsmark" align="center" height="70px" width="70px" src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif"></h3></div>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=github,javascript,typescript,mongodb,java,fastapi,pytorch"/><br>
-  <img src="https://skillicons.dev/icons?i=react,html,css,vscode,figma,git"/>
+  <img src="https://skillicons.dev/icons?i=github,javascript,python,mongodb,java,fastapi,pytorch"/><br>
+  <img src="https://skillicons.dev/icons?i=react,html,css,vscode,git"/>
 </div>
 
 <hr/>
